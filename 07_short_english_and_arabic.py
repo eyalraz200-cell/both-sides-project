@@ -152,7 +152,7 @@ def command_download():
             en, ar = m.norm(res["description_en"]), m.norm(res["description_ar"])
             if not en or not ar: continue
             he_len = len(m.norm(job["user_text"].split("\n")[1]))
-            cap = min(380, max(60, int(he_len * 1.6)))
+            cap = max(60, int(he_len * 1.6)) if he_len <= 237 else max(380, int(he_len * 1.5))   # long Hebrew: the ceiling scales with it
             if len(en) > cap or len(ar) > cap:
                 ws.cell(r, c_note, f"too long: en {len(en)}, ar {len(ar)}, hebrew {he_len}")
                 long_ += 1; continue           # left blank: the next run of 07 re-sends it with this note

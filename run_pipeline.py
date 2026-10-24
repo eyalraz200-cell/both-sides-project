@@ -68,6 +68,9 @@ def state_of(state_file):
     return json.loads(p.read_text()) if p.exists() else None
 
 
+resumed_once = set()
+
+
 def run_step(script, state_file, suffix, dry_run):
     print(f"\n==== {script}", flush=True)
     if dry_run:
@@ -80,6 +83,9 @@ def run_step(script, state_file, suffix, dry_run):
                  and any(c.get("batch_id") for c in st.get("chunks", [])))
     if in_flight:
         print("  batch already submitted for this workbook — resuming, not resubmitting")
+        # rows added after that batch was submitted are still waiting: run the step
+        # once more after this download (a second pass sends only what is left)
+        resumed_once.add(script)
     else:
         run(script, "submit", str(XLSX))
         st = state_of(state_file)
@@ -157,6 +163,9 @@ def main():
         steps = STEPS[idx:]
     for script, state_file, suffix in steps:
         run_step(script, state_file, suffix, a.dry_run)
+        if script in resumed_once:          # a stale batch was finished first; now send what it missed
+            resumed_once.discard(script)
+            run_step(script, state_file, suffix, a.dry_run)
     if not a.dry_run and not a.xlsx:
         regenerate_and_report()
 

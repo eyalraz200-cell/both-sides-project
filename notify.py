@@ -31,7 +31,12 @@ def sh(*cmd):
 
 
 def build_body():
+    # "today" is the day of the latest fetch, so a report run later (a re-run, a retry
+    # after a failed issue) still describes that fetch rather than an empty day
     today = dt.date.today()
+    _lf = FILTER_DIR / "last-fetch.json"
+    if _lf.exists() and json.loads(_lf.read_text()).get("run"):
+        today = dt.date.fromisoformat(json.loads(_lf.read_text())["run"])
     ws = openpyxl.load_workbook(XLSX, read_only=True).active
     rows = list(ws.iter_rows(values_only=True))
     h = rows[0]
@@ -98,7 +103,11 @@ def main():
     labels = sh("gh", "label", "list", "--json", "name", "-q", ".[].name").split()
     if LABEL not in labels:
         sh("gh", "label", "create", LABEL, "--color", "0E8A16", "--description", "weekly data refresh awaiting approval")
-    url = sh("gh", "issue", "create", "--title", title, "--body", body, "--label", LABEL)
+    r = subprocess.run(["gh", "issue", "create", "--title", title, "--body", body, "--label", LABEL],
+                       cwd=ROOT, text=True, capture_output=True)
+    url = r.stdout.strip()
+    if not url.rstrip("/").split("/")[-1].isdigit():
+        sys.exit(f"gh issue create failed: {r.stderr.strip()[:500]}")
     number = int(url.rstrip("/").split("/")[-1])
     FILTER_DIR.mkdir(exist_ok=True)
     PENDING.write_text(json.dumps({"number": number, "url": url, "opened": str(dt.date.today())}) + "\n")
