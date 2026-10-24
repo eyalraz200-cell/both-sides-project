@@ -174,8 +174,12 @@ the credits card's link in each page's markup).
 
 The site is served by GitHub Pages at `https://both-sides.the7eye.org.il/` (the `CNAME`; the old `eyalraz200-cell.github.io/both-sides-project/` 301s there)
 (no `CNAME`). The page carries a `<title>`, a `<meta name="description">`, a
-self-referencing absolute `<link rel="canonical">`, the OG/Twitter card set, a favicon and
-`lang="he"`. `robots.txt` (allow-all + the `Sitemap:` line) and `sitemap.xml` (the root and `methodology.html`)
+self-referencing absolute `<link rel="canonical">`, the OG/Twitter card set, the favicon set and
+`lang="he"`. The favicon is four files at the root, linked from all six pages (story + methodology,
+the `en/`/`ar/` methodology twins via `../`): `favicon.svg` (the source mark, two squares), `favicon-32.png`
+and `favicon-192.png` (rasterised with Pillow for the browsers that ignore SVG icons, Android Chrome among
+them) and `apple-touch-icon.png` (180px, opaque white ground, inset mark; iOS Safari reads only this one
+for both the tab and the home-screen icon). Change the mark in the SVG and regenerate the three PNGs. `robots.txt` (allow-all + the `Sitemap:` line) and `sitemap.xml` (the root and `methodology.html`)
 sit at the repo root.
 
 Two things that are easy to get wrong here:
