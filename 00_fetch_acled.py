@@ -101,13 +101,16 @@ def fetch(token, since_ts, url=READ_URL, ts_field="timestamp"):
     # One request for both countries: a second request on the same token came back 401
     # (2026-10-07), so never loop countries on one token.
     for country in ["|".join(COUNTRIES)]:
-        page = 1
+        # ACLED dropped `page` in autumn 2026: the first request carries no cursor, every
+        # response names the next one (`next_cursor` in the JSON body, X-Next-Cursor header);
+        # an empty/missing cursor means the last page.
+        cursor, page = None, 1
         while True:
             params = {
                 "_format": "json", "country": country,
                 ts_field: since_ts, f"{ts_field}_where": ">",
                 **({"event_date": DATASET_START, "event_date_where": ">="} if url == READ_URL else {}),
-                "limit": PAGE, "page": page,
+                "limit": PAGE, **({"cursor": cursor} if cursor else {}),
             }
             r = requests.get(url, headers=hdr, params=params, timeout=180)
             if r.status_code != 200:
@@ -117,7 +120,8 @@ def fetch(token, since_ts, url=READ_URL, ts_field="timestamp"):
             data = body.get("data", [])
             out.extend(data)
             print(f"  {country}: page {page}, {len(data)} rows")
-            if len(data) < PAGE:
+            cursor = body.get("next_cursor") or r.headers.get("X-Next-Cursor")
+            if not data or not cursor:
                 break
             page += 1
     return out
