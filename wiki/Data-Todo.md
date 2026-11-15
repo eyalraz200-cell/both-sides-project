@@ -22,6 +22,13 @@ date; the rules behind each one live in [Data](Data.md).
       ordered).
 
 ## Schedule
+- [ ] **Three dead weeks, 2026-10-21 → 2026-11-15:** the 10-21 refresh (180 events to 10-16) sat
+      unapproved on issue #18; 10-29 runs hit `Operation not permitted` on Python again (cause
+      unknown, did not recur after the move); the folder then moved to
+      `~/Documents/Work/Projects/…`, so the 11-04 / 11-11 weekly and 11-10 monthly jobs could not
+      start (plists repointed 2026-11-15); and ACLED retired the `page` parameter (cursor paging
+      since 2026-11-15). The hourly catch-up re-runs the weekly refresh by itself now that
+      `last-fetch.json` is overdue; ~706 new ACLED rows are waiting.
 - [x] **launchd could not read the project folder** (2026-10-15): macOS privacy protection.
       Fixed the same day — Full Disk Access granted to zsh, Python.app, git, gh and node, and
       the plists now start `/bin/zsh <script>` rather than the script file (see
