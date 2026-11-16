@@ -17,8 +17,11 @@ if [[ ! -e $LAST ]] || [[ -n $(find $LAST -mtime +7) ]]; then
   echo "==== $(date) catch-up: weekly refresh overdue"
   ./refresh_weekly.sh >> _acled-filter/launchd-weekly.log 2>&1
 fi
-LAST_TIUD=_acled-filter/last-tiud.json                 # the monthly Fortress refresh, same idea (> 35 days)
-if [[ -e $LAST_TIUD ]] && [[ -n $(find $LAST_TIUD -mtime +35) ]]; then
+# Monthly Fortress refresh: due on the 10th; overdue once this month's 10th has passed and the
+# last export is older than that 10th (a shut-down Mac on the 10th, a moved folder, any miss).
+LAST_TIUD=_acled-filter/last-tiud.json
+DUE=$(date +%Y-%m-10)
+if [[ $(date +%Y-%m-%d) > $DUE || $(date +%Y-%m-%d) == $DUE ]] && [[ ! -e $LAST_TIUD || $(python3 -c "import json;print(json.load(open('$LAST_TIUD')).get('run',''))") < $DUE ]]; then
   echo "==== $(date) catch-up: monthly Fortress refresh overdue"
   ./refresh_monthly.sh >> _acled-filter/launchd-monthly.log 2>&1
 fi
