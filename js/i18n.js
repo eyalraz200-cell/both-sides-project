@@ -17,7 +17,7 @@ const I18N_EN = {
   // Camps
   // The \n is a line break on the PHONE only (.lang-en .camp-header is
   // `pre` under 600px); everywhere else it collapses to a space.
-  "קואליציית נתניהו": "The Netanyahu\nCoalition",
+  "גוש נתניהו": "The Netanyahu\nBloc",
   "גוש השינוי": "The Change\nBloc",
   // Groups
   "גורמים ערבים ישראלים": "Arab Israeli actors",
@@ -90,7 +90,7 @@ const I18N_EN = {
   "סווגה כפעולה קיצונית": "marked as an extreme action",
   "הוחזרה לפעולות לגיטימיות": "returned to legitimate actions",
   "{total} מתוך {n} מסווגות כקיצוניות.": "{total} of {n} marked as extreme.",
-  "אירועים שסווגו כקיצונים — גוש השינוי: {l}, קואליציית נתניהו: {r}.": "Events marked as extreme — the Change Bloc: {l}, the Netanyahu Coalition: {r}.",
+  "אירועים שסווגו כקיצונים — גוש השינוי: {l}, גוש נתניהו: {r}.": "Events marked as extreme — the Change Bloc: {l}, the Netanyahu Bloc: {r}.",
   "כדי להמשיך, סווגו לפחות סוג פעולה אחד כקיצוני.": "To continue, mark at least one type of action as extreme.",
   // Action types
   "הפגנה לא אלימה": "Non-violent protest",
@@ -111,7 +111,7 @@ const I18N_EN = {
 // Arabic in place if you must, but re-running the script overwrites the block.
 const I18N_AR = {
   // I18N_AR_START
-  "קואליציית נתניהו": "ائتلاف نتنياهو",
+  "גוש נתניהו": "كتلة نتنياهو",
   "גוש השינוי": "كتلة التغيير",
   "גורמים ערבים ישראלים": "عناصر من مواطني إسرائيل العرب",
   "תנועות התנחלות באיו״ש": "حركات المستوطنين في الضفة الغربية",
@@ -174,7 +174,7 @@ const I18N_AR = {
   "סווגה כפעולה קיצונית": "صُنّف تحركًا متطرفًا",
   "הוחזרה לפעולות לגיטימיות": "أُعيد إلى التحركات المشروعة",
   "{total} מתוך {n} מסווגות כקיצוניות.": "{total} من أصل {n} مصنّفة متطرفة.",
-  "אירועים שסווגו כקיצונים — גוש השינוי: {l}, קואליציית נתניהו: {r}.": "الأحداث المصنّفة متطرفة — كتلة التغيير: {l}، ائتلاف نتنياهو: {r}.",
+  "אירועים שסווגו כקיצונים — גוש השינוי: {l}, גוש נתניהו: {r}.": "الأحداث المصنّفة متطرفة — كتلة التغيير: {l}، كتلة نتنياهو: {r}.",
   "כדי להמשיך, סווגו לפחות סוג פעולה אחד כקיצוני.": "للمتابعة، صنّفوا نوع تحرك واحدًا على الأقل كتحرك متطرف.",
   "הפגנה לא אלימה": "مظاهرة سلمية",
   "חסימת כביש": "إغلاق طريق",

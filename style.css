@@ -2354,7 +2354,7 @@ body.page9-pills-tight .page9-pill.page9-pill-ghost {
      exactly how a 200vh attempt read as "stuck". Height here is spacing only
      while the wrapper is static; sticky turns it into hold time.
      The spacing is SOLVED by p12SpacingFit() (page12.js) on the wrapper as
-     50vh + half card 1, followed by three 100vh .page13-follow blocks — see
+     50vh + half card 1, followed by two 100vh .page13-follow blocks — see
      there. Don't replace it with a fixed vh: any fixed value is off by the
      half-card it ignores (the fade/gate/freeze all measure offsetTop, not this
      height, so they don't care). */
@@ -2362,11 +2362,11 @@ body.page9-pills-tight .page9-pill.page9-pill-ghost {
   padding: 0;
 }
 
-/* The closing statement's cards 2-4 (index.html). Ordinary house title
+/* The closing statement's cards 2-3 (index.html). Ordinary house title
    blocks — each centred in a 100vh run — placed after card 1's wrapper, whose
    height is solved to 50vh + half card 1 (p12SpacingFit). So card centres sit
-   halfCard, 100vh + halfCard, 200vh + halfCard and 300vh + halfCard below the
-   section top, and @fold14's partner card 400vh + halfCard: 100vh apart, house
+   halfCard, 100vh + halfCard and 200vh + halfCard below the
+   section top, and @fold14's partner card 300vh + halfCard: 100vh apart, house
    rhythm. The gate,
    fold13ScrollT and .frozen all measure #page-14's offsetTop / the wrapper's
    top, so the extra height moves none of them. Carries the gutter itself
@@ -2384,6 +2384,14 @@ body.page9-pills-tight .page9-pill.page9-pill-ghost {
 @media (max-width: 600px) {
   .page13-follow {
     padding: 0 24px;
+  }
+}
+/* Closing card 3, Hebrew desktop: its second line is 5px too long for the house
+   29px side padding, which dropped «הבאות?» onto a line of its own. Trimmed on
+   the ragged (left) side only, so the card width and text edge stay put. */
+@media (min-width: 601px) {
+  html:not(.lang-en):not(.lang-ar) .page13-follow:last-child .text-card-frame {
+    padding-left: 19px;
   }
 }
 
@@ -2841,7 +2849,7 @@ body.page9-pills-tight .page9-pill.page9-pill-ghost {
   color: #000;
 }
 
-/* The two camp headers ("קואליציית נתניהו" / "גוש השינוי") — no Figma node, new
+/* The two camp headers ("גוש נתניהו" / "גוש השינוי") — no Figma node, new
    content per explicit written spec. ONE pair of elements spanning three
    folds, not a fold-4 thing: they type in at @fold2, stay through @fold3 and
    un-type at @fold4 — not fold-4-only, despite living near @fold4's code.

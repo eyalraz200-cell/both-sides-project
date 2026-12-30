@@ -12,8 +12,8 @@
 > too, never «وسيلة الإيضاح»), and every `I18N_AR` value added since the last API run — the
 > screen-reader strings, the loading text and the reworded action-type tooltips. All are in
 > `ar_translations.json`.
-> **Also user-supplied (2026-10-06):** the English and Arabic of @fold13's four closing cards
-> (`html:fold13-1`…`-4` in `ar_translations.json`).
+> **Also user-supplied (2026-10-06):** the English and Arabic of @fold13's closing cards (cut to three and reworded 2026-12-30: the changed phrases were adapted by Claude and need the user's OK)
+> (`html:fold13-1`…`-3` in `ar_translations.json`).
 
 The Hebrew page is where copy gets written first. This file is the **ledger of Hebrew
 strings that have changed and whose English counterpart has not caught up yet**, so nothing

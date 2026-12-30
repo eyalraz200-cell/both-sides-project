@@ -8,7 +8,7 @@ anywhere, hero dots included. Any doc claiming 8/10/12 groups is stale.
 
 `GROUPS` is the source of truth for colors, labels and the `actor` join key.
 
-**קואליציית נתניהו (coalition column, screen-right), top → bottom:**
+**גוש נתניהו (coalition column, screen-right), top → bottom:**
 
 | Color | Label | `actor` |
 |---|---|---|
@@ -53,7 +53,7 @@ values in `GROUPS`.
 
 **Mobile swaps two pairs.** Under the breakpoint the order is the desktop sort with
 `MOBILE_ROW_SWAPS` (`js/groups.js`) applied — מתנגדי הרפורמה המשפטית ומדיניות הממשלה ↔ תומכי עסקת חטופים
-ומתנגדי המלחמה in גוש השינוי, and מפגינים חרדים ↔ קבוצות ימין שמרניות in קואליציית נתניהו — so
+ומתנגדי המלחמה in גוש השינוי, and מפגינים חרדים ↔ קבוצות ימין שמרניות in גוש נתניהו — so
 mobile reads **תנועות התנחלות / קבוצות ימין / מפגינים חרדים** and **תומכי עסקת חטופים /
 מתנגדי הרפורמה / גורמים ערבים ישראלים**, top→bottom. Everything that derives the order goes
 through one helper, `campRowOrder(camp, mobile)`: @fold3's column (`legendRow`) and the

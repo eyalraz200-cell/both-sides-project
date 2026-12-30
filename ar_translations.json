@@ -191,30 +191,23 @@
  {
   "id": "html:fold13-1",
   "kind": "html",
-  "he": "            <h2 class=\"section-title text-card-frame\">נורמות פוליטיות רבות נפרצו כאן לאורך ארבע השנים האחרונות. את ההקצנה יש לבחון, לבקר ולאכוף באופן שקול מכל צידי המפה.&#x200F;</h2>",
-  "en": "            <h2 class=\"section-title text-card-frame\">Many political norms have been broken here over the past four years. Radicalization must be examined and challenged, and the law enforced fairly across the political spectrum.</h2>",
-  "ar": "            <h2 class=\"section-title text-card-frame\">انتُهكت هنا أعراف سياسية كثيرة خلال السنوات الأربع الماضية. ويجب إخضاع التطرّف للفحص والنقد، وتطبيق القانون بإنصاف على جميع أطراف الطيف السياسي.&#x200F;</h2>"
+  "he": "            <h2 class=\"section-title text-card-frame\">נורמות פוליטיות רבות נפרצו כאן בשנים האחרונות. את ההקצנה יש לבחון, לבקר ולאכוף באופן שקול מכל צידי המפה.&#x200F;</h2>",
+  "en": "            <h2 class=\"section-title text-card-frame\">Many political norms have been broken here in recent years. Radicalization must be examined and challenged, and the law enforced fairly across the political spectrum.</h2>",
+  "ar": "            <h2 class=\"section-title text-card-frame\">انتُهكت هنا أعراف سياسية كثيرة خلال السنوات الأخيرة. ويجب إخضاع التطرّف للفحص والنقد، وتطبيق القانون بإنصاف على جميع أطراف الطيف السياسي.&#x200F;</h2>"
  },
  {
   "id": "html:fold13-2",
   "kind": "html",
-  "he": "            <h2 class=\"section-title text-card-frame\">אזרחי ישראל ימשיכו להיות מעורבים פוליטית גם הרבה מעבר למערכת הבחירות הקרובה. אך באיזה אופן?&#x200F;</h2>",
-  "en": "            <h2 class=\"section-title text-card-frame\">Israeli citizens will remain politically engaged long after the upcoming election. But what form will that engagement take?</h2>",
-  "ar": "            <h2 class=\"section-title text-card-frame\">سيظلّ المواطنون الإسرائيليون منخرطين في السياسة حتى بعد الانتخابات المقبلة بوقت طويل. لكن بأيّ شكل؟&#x200F;</h2>"
+  "he": "            <h2 class=\"section-title text-card-frame\">אזרחי ישראל ימשיכו להיות מעורבים פוליטית גם בעתיד, אך באיזה אופן?&#x200F;</h2>",
+  "en": "            <h2 class=\"section-title text-card-frame\">Israeli citizens will remain politically engaged in the future, but what form will that engagement take?</h2>",
+  "ar": "            <h2 class=\"section-title text-card-frame\">سيظلّ المواطنون الإسرائيليون منخرطين في السياسة في المستقبل أيضًا، لكن بأيّ شكل؟&#x200F;</h2>"
  },
  {
   "id": "html:fold13-3",
   "kind": "html",
-  "he": "            <h2 class=\"section-title text-card-frame\">האם הממשלה הבאה תשכיל להיות קשובה לרחשי הציבור, לאכוף את החוק ולהפוך את המגמה המסוכנת? או האם היא תנצל את כוחה לאכיפה בררנית? או אף תעודד הקצנה נוספת?&#x200F;</h2>",
-  "en": "            <h2 class=\"section-title text-card-frame\">Will the next government listen to the public, uphold the law, and reverse this dangerous trend? Or will it use its power to enforce the law selectively - or even encourage further radicalization?</h2>",
-  "ar": "            <h2 class=\"section-title text-card-frame\">هل ستُحسن الحكومة المقبلة الإصغاء إلى نبض الشارع، وتطبيق القانون، وعكس هذا المسار الخطير؟ أم ستستغلّ سلطتها لتطبيق القانون بصورة انتقائية؟ بل هل ستشجّع على مزيد من التطرّف؟&#x200F;</h2>"
- },
- {
-  "id": "html:fold13-4",
-  "kind": "html",
-  "he": "            <h2 class=\"section-title text-card-frame\">ומה איתך? כיצד יעצבו הבחירות שלך - בקלפי ומחוצה לו - את התרבות הפוליטית הישראלית בשנים הבאות?&#x200F;</h2>",
-  "en": "            <h2 class=\"section-title text-card-frame\">And what about you? How will your choices - at the ballot box and beyond - shape Israeli political culture in the years ahead?</h2>",
-  "ar": "            <h2 class=\"section-title text-card-frame\">وماذا عنك؟ كيف ستُسهم اختياراتك - في صندوق الاقتراع وخارجه - في تشكيل الثقافة السياسية الإسرائيلية في السنوات المقبلة؟&#x200F;</h2>"
+  "he": "            <h2 class=\"section-title text-card-frame\">ומה איתך? כיצד יעצבו הפעולות שלך את התרבות הפוליטית הישראלית בשנים הבאות?&#x200F;</h2>",
+  "en": "            <h2 class=\"section-title text-card-frame\">And what about you? How will your actions shape Israeli political culture in the years ahead?</h2>",
+  "ar": "            <h2 class=\"section-title text-card-frame\">وماذا عنك؟ كيف ستُسهم أفعالك في تشكيل الثقافة السياسية الإسرائيلية في السنوات المقبلة؟&#x200F;</h2>"
  },
  {
   "id": "html:284",
@@ -303,9 +296,9 @@
  {
   "id": "js:0",
   "kind": "js",
-  "he": "קואליציית נתניהו",
-  "en": "The Netanyahu\nCoalition",
-  "ar": "ائتلاف نتنياهو"
+  "he": "גוש נתניהו",
+  "en": "The Netanyahu\nBloc",
+  "ar": "كتلة نتنياهو"
  },
  {
   "id": "js:1",
@@ -744,9 +737,9 @@
  {
   "id": "js:60",
   "kind": "js",
-  "he": "אירועים שסווגו כקיצונים — גוש השינוי: {l}, קואליציית נתניהו: {r}.",
-  "en": "Events marked as extreme — the Change Bloc: {l}, the Netanyahu Coalition: {r}.",
-  "ar": "الأحداث المصنّفة متطرفة — كتلة التغيير: {l}، ائتلاف نتنياهو: {r}."
+  "he": "אירועים שסווגו כקיצונים — גוש השינוי: {l}, גוש נתניהו: {r}.",
+  "en": "Events marked as extreme — the Change Bloc: {l}, the Netanyahu Bloc: {r}.",
+  "ar": "الأحداث المصنّفة متطرفة — كتلة التغيير: {l}، كتلة نتنياهو: {r}."
  },
  {
   "id": "js:61",
